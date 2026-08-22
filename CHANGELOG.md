@@ -4,6 +4,18 @@
 バージョン番号はSemantic Versioning（`MAJOR.MINOR.PATCH`）に基づきます。
 Arduinoスケッチ名では、ドットの代わりにアンダースコアを使用します。
 
+## v0.3.1 - 2026-08-22
+
+### 名称変更
+
+- Slave側の命名をMaster側と統一するため、スケッチフォルダを
+  `progmicrorosConductorArmDual_v0_3_0`から
+  `progMrosConductorSlaveDualArm_v0_3_0`へ変更。
+- Arduino IDEのスケッチフォルダ規則に合わせ、メインスケッチを
+  `progMrosConductorSlaveDualArm_v0_3_0.ino`へ変更。
+- 関節可動範囲計測資料と統合運用マニュアル内の旧名称を更新。
+- 機体の表示名称を `MasterDualArm` / `SlaveDualArm` に統一。
+
 ## v0.3.0 - 2026-08-21
 
 ### 修正
